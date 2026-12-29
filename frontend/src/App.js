@@ -463,31 +463,26 @@ function App() {
                 {/* Member Card 1 */}
                 <div className="bg-gradient-to-br from-purple-50 to-blue-50 dark:from-purple-900/20 dark:to-blue-900/20 rounded-xl p-4 hover:scale-105 transition-transform duration-200 border border-purple-200 dark:border-purple-800">
                   <p className="font-semibold text-gray-800 dark:text-gray-200">Umais Nisar</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">ID: 0448650</p>
                 </div>
 
                 {/* Member Card 2 */}
                 <div className="bg-gradient-to-br from-pink-50 to-purple-50 dark:from-pink-900/20 dark:to-purple-900/20 rounded-xl p-4 hover:scale-105 transition-transform duration-200 border border-pink-200 dark:border-pink-800">
                   <p className="font-semibold text-gray-800 dark:text-gray-200">Muhammad Shaheryar Khalid</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">ID: 0446240</p>
                 </div>
 
                 {/* Member Card 3 */}
                 <div className="bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-900/20 dark:to-cyan-900/20 rounded-xl p-4 hover:scale-105 transition-transform duration-200 border border-blue-200 dark:border-blue-800">
                   <p className="font-semibold text-gray-800 dark:text-gray-200">Amna Kulsoom</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">ID: 0464475</p>
                 </div>
 
                 {/* Member Card 4 */}
                 <div className="bg-gradient-to-br from-indigo-50 to-purple-50 dark:from-indigo-900/20 dark:to-purple-900/20 rounded-xl p-4 hover:scale-105 transition-transform duration-200 border border-indigo-200 dark:border-indigo-800">
                   <p className="font-semibold text-gray-800 dark:text-gray-200">Md Mohiuddin Chowdhury</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">ID: 0448304</p>
                 </div>
 
                 {/* Member Card 5 */}
                 <div className="bg-gradient-to-br from-rose-50 to-pink-50 dark:from-rose-900/20 dark:to-pink-900/20 rounded-xl p-4 hover:scale-105 transition-transform duration-200 border border-rose-200 dark:border-rose-800">
                   <p className="font-semibold text-gray-800 dark:text-gray-200">Pooja Painter</p>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">ID: 0466870</p>
                 </div>
               </div>
 
